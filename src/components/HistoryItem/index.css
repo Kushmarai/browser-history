@@ -1,0 +1,38 @@
+.list-item {
+  background-color: #ffffff;
+  margin: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.time {
+  color: #475569;
+  font-size: 18px;
+  font-family: 'Roboto';
+  margin-left: 8px;
+  margin-right: 6px;
+}
+.app-logo {
+  height: 30px;
+  width: 30px;
+  margin-left: 32px;
+  margin-right: 8px;
+}
+.link {
+  color: #64748b;
+  font-size: 15px;
+  font-family: 'Roboto';
+  margin-left: 4px;
+  margin-right: 8px;
+}
+.del-icon {
+  height: 20px;
+  width: 20px;
+}
+.del-button {
+  margin-left: auto;
+  background-color: transparent;
+  border-width: 0px;
+  cursor: pointer;
+}
